@@ -1,0 +1,75 @@
+.iphone_16_pro_div{
+  width: 100%;
+  height: 600px;
+  background-color: black;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+  display:flex ;
+  flex-direction: column;
+}
+.i16pro_h1{
+  color: white;
+  font-size: 46px;
+  font-family: sans-serif;
+}
+.i16pro_butt{
+  width: 150px;
+  height: 50px;
+  background-color: #0071e3;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 20px;
+}
+a{
+  text-decoration: none;
+}
+.iphone_16{
+  width: 100%;
+  height: 600px;
+  background-color: #b8d0ee;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+  display:flex ;
+  flex-direction: column;
+}
+.i16_h1{
+   color: white;
+  font-size: 46px;
+  font-family: sans-serif;
+}
+.iphone_16_bt{
+  width: 150px;
+  height: 50px;
+  background-color: white;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 30px;
+  font-size: 20px;
+}
+.ipat_mini{
+  width: 100%;
+  height: 600px;
+  background-color: white;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+  display:flex ;
+  flex-direction: column;
+}
+.ipad_m_h1{
+    color: black;
+  font-size: 46px;
+  font-family: sans-serif;
+}
+.ipat_mni_bt{
+  width: 150px;
+  height: 50px;
+  background-color: rgb(92, 92, 228);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 30px;
+  font-size: 20px;
+}
